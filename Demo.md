@@ -1,0 +1,1 @@
+![textplan](https://github.com/user-attachments/assets/32235f96-331f-4d42-919d-6e6636d72261)
